@@ -6,17 +6,17 @@ Here is the developer documentation for Consumer App:
 
 - **UI-Consumer**
   
-  - This repo make in Vue.js with vuex state management which is used for frontend, UX and send for Axios request.
+  - This repo is in Vue.js with vuex state management which is used for frontend, UX, and for sending Axios requests.
 
 - **API-Consumer**
   
-  - This repo handled the backend request such as validation, verification process, payment process, signup & login via third parties
+  - This repo handles the backend requests such as validation, verification process, payment process, signup & login via third parties.
 
-#### How to setup a local development environment?
+#### How to set up a local development environment?
 
-Clone the both repositories (UI-Consumer and API-Consumer) in our local machine with development branch.
+Clone both repositories (UI-Consumer and API-Consumer) in your local machine with the development branch.
 
-- **with UI-Consumer**
+- **With UI-Consumer**
   
   - install the npm package
     
@@ -30,7 +30,7 @@ Clone the both repositories (UI-Consumer and API-Consumer) in our local machine 
     npm run serve
     ```
 
-- **with API-Consumer**
+- **With API-Consumer**
   
   - install the composer
     
@@ -48,11 +48,11 @@ Clone the both repositories (UI-Consumer and API-Consumer) in our local machine 
 
 - Install PuTTY on Ubuntu/windows
 
-- Add the credentials then login
+- Add credentials, then login
 
 - Open the command prompt of the server
 
-- Give permission using the command
+- Give permission to use the command
   
   ```
   sudo su -
@@ -74,15 +74,13 @@ Clone the both repositories (UI-Consumer and API-Consumer) in our local machine 
 
 - **In UI-Consumer**
   
-  - we have env files such as .env.production where we have added the api url and any third party uses check
+  - we have env files such as .env.production where we have added the API URL and any third-party user checks
 
 - **In API-Consumer**
   
-  - Here we are using one main database which is related to table data such as users table
-  
-  - And another 10 database which have same structure
+  - Here we are using one main database which is related to table data such as user's table and another 10 databases which have the same structure
 
-- The third party keys and configurations settings are added in .env file
+- The third-party keys and configurations settings are added in the .env file
 
 - Generate a new Application Key
   
@@ -92,13 +90,13 @@ Clone the both repositories (UI-Consumer and API-Consumer) in our local machine 
 
 #### How is the code structured?
 
-The most important things code structured both frontend & backend in Consumer APP
+The most important things about code structure in both frontend & backend in Consumer APP
 
 - **For UI-Consumer**
   
   - The function and variables name should be camel case eg. consumerApp
   
-  - For the static data we are using constant.js file
+  - For the static data we are using the constant.js file
 
 - **For API-Consumer**
   
@@ -112,13 +110,13 @@ The most important things code structured both frontend & backend in Consumer AP
   
   - For making code to abstractions, not concretions, so we are using Repository pattern, please use the same.
   
-  - For email service we are using event, listeners and Notifications class with queue job
+  - For email service, we are using event, listeners, and Notifications class with queue job
   
-  - Same as email service, we also using Notifications class for payment success
+  - Same as email service, we also use the Notifications class for payment success
   
-  - For the static data or enum values we are using the Utill in consumer app
+  - For the static data or enum values we are using the Utill in the consumer app
   
-  - All the environment values get from config files
+  - All the environment values are coming from config files
   
   - We are using traits and helper functions for removing the duplicates
   
@@ -155,13 +153,13 @@ Backend-->Frontend: Send response
 
 4. **Login with SmartSteuer**
    
-   - SmartSteuer is the Single Sign-On(SSO) using this our SmartSteuer Partner login our portal. In this user uses https://grundsteuer-service.stage.smartsteuer.de/navigate-to-fino this url to get logged in to our portal.
+   - SmartSteuer is the Single Sign-On(SSO) using this our SmartSteuer Partner login our portal. This user uses https://grundsteuer-service.stage.smartsteuer.de/navigate-to-fino this URL to get logged in to our portal.
    
    - We are using `login.smartsteuer` route to verify user and login to the portal
 
 5. **YES Signup**
    
-   - In YES we use YES Identity Service to get users verified data for Signup. Using YES we pre-fill the registeration form. The User Signup using YES are marked as verified. 
+   - In YES we use YES Identity Service to get users verified data for Signup. Using YES we pre-fill the registration form. The User Signup using YES is marked as verified. 
    
    - We are using `yes.connect` to signup and `yes.user-info` to fetch the user data using YES.
 
