@@ -48,23 +48,21 @@ Clone both repositories (UI-Consumer and API-Consumer) in your local machine wit
 
 - Install PuTTY on Ubuntu/windows
 
-- Add credentials, then login
+- Add server credentials, then login
 
-- Open the command prompt of the server
-
-- Give permission to use the command
+- Give permission by using the below command
   
   ```
   sudo su -
   ```
 
-- Go into the private directory
+- Go inside the private directory
   
   ```
   cd /var/www/vhosts/server/private
   ```
 
-- start your server using the setup.php
+- Start deploying your server using the  **setup.php**  script
   
   ```
   php setup.php user_name branch_name //eg php setup.php manpreet CA-661
@@ -74,11 +72,15 @@ Clone both repositories (UI-Consumer and API-Consumer) in your local machine wit
 
 - **In UI-Consumer**
   
-  - we have env files such as .env.production where we have added the API URL and any third-party user checks
+  - we have env files such as .env.production where we have stored the API URL and any third-party user checks
 
 - **In API-Consumer**
   
-  - Here we are using one main database which is related to table data such as user's table and another 10 databases which have the same structure
+  - Here we are using one main database which is used for storing basic data  such as user's, countries, verification and notifications.
+  - We have another 10 databases which are used for storing properties details.
+    Database name's are like consumer_app_{0-10}, Here {0-10} are the last digit of prim_uid of accounts table.
+
+- Create or duplicate .env.example file to generate .env file.
 
 - The third-party keys and configurations settings are added in the .env file
 
@@ -108,7 +110,7 @@ The most important things about code structure in both frontend & backend in Con
   
   - We are using rules for validations requests
   
-  - For making code to abstractions, not concretions, so we are using Repository pattern, please use the same.
+  - For making code to abstractions, not concretions, we are using Repository pattern, please use the same.
   
   - For email service, we are using event, listeners, and Notifications class with queue job
   
@@ -129,8 +131,8 @@ classDiagram
 Frontend--> Backend: API request  
 Frontend: HTML  
 Frontend: CSS  
-Frontend: VueJS  
-Backend: PHP/Laravel  
+Frontend: Vue.js  
+Backend: Laravel  
 Backend-->Database: Query database
 Database-->Backend: response  
 Database: MySQL  
@@ -161,10 +163,10 @@ Backend-->Frontend: Send response
    
    - In YES we use YES Identity Service to get users verified data for Signup. Using YES we pre-fill the registration form. The User Signup using YES is marked as verified. 
    
-   - We are using `yes.connect` to signup and `yes.user-info` to fetch the user data using YES.
+   - We are using `yes.connect` to signup and `yes.user-info` routes to fetch the user data using YES.
 
 6. **Skendata Integration**
    
    - We use Skendata to fetch the Property District detail using Skendata API.
    
-   - We are using `properties.skendata-fulfillment` and `properties.save-fulfillment` to fetch and save the detail.
+   - We are using `properties.skendata-fulfillment` and `properties.save-fulfillment` routes to fetch and save the detail.
