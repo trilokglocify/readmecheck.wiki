@@ -2,7 +2,7 @@
 
 Here is the developer documentation for Consumer App:
 
-#### What repositories do we have and what are they used for?
+### What repositories do we have and what are they used for?
 
 - **UI-Consumer**
   
@@ -12,7 +12,7 @@ Here is the developer documentation for Consumer App:
   
   - This repo handles the backend requests such as validation, verification process, payment process, signup & login via third parties.
 
-#### How to set up a local development environment?
+### How to set up a local development environment?
 
 Clone both repositories (UI-Consumer and API-Consumer) in your local machine with the development branch.
 
@@ -44,7 +44,7 @@ Clone both repositories (UI-Consumer and API-Consumer) in your local machine wit
     php artisan serve
     ```
 
-#### How to use/work with the Linux Dev Machine, how to work with setup.php?
+### How to use/work with the Linux Dev Machine, how to work with setup.php?
 
 - Install PuTTY on Ubuntu/windows
 
@@ -70,7 +70,7 @@ Clone both repositories (UI-Consumer and API-Consumer) in your local machine wit
   php setup.php user_name branch_name //eg php setup.php manpreet CA-661
   ```
 
-#### Where are configurations made, such as database connection?
+### Where are configurations made, such as database connection?
 
 - **In UI-Consumer**
   
@@ -88,7 +88,7 @@ Clone both repositories (UI-Consumer and API-Consumer) in your local machine wit
   php artisan key:generate
   ```
 
-#### How is the code structured?
+### How is the code structured?
 
 The most important things about code structure in both frontend & backend in Consumer APP
 
@@ -122,7 +122,7 @@ The most important things about code structure in both frontend & backend in Con
   
   - For the language we are using Laravel default lang structured
 
-#### FlowChart: How does the system work (UI → Backend → Database)
+### FlowChart: How does the system work (UI → Backend → Database)
 
 ```mermaid
 classDiagram  
@@ -137,7 +137,7 @@ Database: MySQL
 Backend-->Frontend: Send response  
 ```
 
-#### Key features shortly explained: What they are good for and where do we find the codes:
+### Key features shortly explained: What they are good for and where do we find the codes:
 
 1. **Verification Process**
    
