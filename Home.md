@@ -6,11 +6,11 @@ Here is the developer documentation for Consumer App:
 
 - **UI-Consumer**
   
-  - This repo is in Vue.js with vuex state management which is used for frontend, UX, and for sending Axios requests.
+  This repo is in Vue.js with vuex state management which is used for frontend, UX, and for sending Axios requests.
 
 - **API-Consumer**
   
-  - This repo handles the backend requests such as validation, verification process, payment process, signup & login via third parties.
+  This repo handles the backend requests such as validation, verification process, payment process, signup & login via third parties.
 
 ### How to set up a local development environment?
 
@@ -18,31 +18,31 @@ Clone both repositories (UI-Consumer and API-Consumer) in your local machine wit
 
 - **With UI-Consumer**
   
-  - install the npm package
-    
-    ```
-    npm install
-    ```
+  install the npm package
   
-  - Start the app
-    
-    ```
-    npm run serve
-    ```
+  ```
+  npm install
+  ```
+  
+  Start the app
+  
+  ```
+  npm run serve
+  ```
 
 - **With API-Consumer**
   
-  - install the composer
-    
-    ```
-    composer install
-    ```
+  install the composer
   
-  - start the app
-    
-    ```
-    php artisan serve
-    ```
+  ```
+  composer install
+  ```
+  
+  start the app
+  
+  ```
+  php artisan serve
+  ```
 
 ### How to use/work with the Linux Dev Machine, how to work with setup.php?
 
