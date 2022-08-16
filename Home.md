@@ -76,8 +76,8 @@ Clone both repositories (UI-Consumer and API-Consumer) in your local machine wit
 
 - **In API-Consumer**
   
-  - Here we are using one main database which is used for storing basic data  such as user's, countries, verification and notifications.
-  - We have another 10 databases which are used for storing properties details.
+  - Here we are using one main database which is used for storing basic data such as users, countries, verification and notifications.
+  - We have another 10 databases which are used for storing property details.
     Database name's are like consumer_app_{0-10}, Here {0-10} are the last digit of prim_uid of accounts table.
 
 - Create or duplicate .env.example file to generate .env file.
@@ -143,7 +143,7 @@ Backend-->Frontend: Send response
 
 1. **Verification Process**
    
-   The verification process used to varify the user account. We are verifing the account using two methods: 
+   The verification process is used to verify the user account. We are verifying the account using two methods: 
    
    - By documents
      
@@ -151,7 +151,7 @@ Backend-->Frontend: Send response
    
    - By bank
      
-     We are using `verifications.by-bank.verify` route to initialize the process and redirect user to bank list page and `verifications.by-bank.user` route to verify the account using the bank response.
+     We are using `verifications.by-bank.verify` route to initialize the process and redirect the user to the bank list page and the `verifications.by-bank.user` route to verify the account using the bank response.
 
 2. **Payment Process**
    
@@ -159,17 +159,17 @@ Backend-->Frontend: Send response
    
    - Sofort
      
-     We are using `payment` route for redicting the payment screen and `payment.execute` route to credited the payment.
+     We are using the `payment` route for redicting the payment screen and `payment.execute` route to credit the payment.
    
    - PayPal
      
-     For paypal payment we are using the same routes as Sofort.
+     For Paypal payment, we are using the same routes as Sofort.
    
    - Stripe
      
      Pending...
    
-   And for fino free credit we are using We are using `payment.fino` route.
+   And for fino-free credit, we are using `payment.fino` route.
 
 3. **ELSTER Validation & Submission**
    
@@ -181,7 +181,7 @@ Backend-->Frontend: Send response
    
    - SmartSteuer is the Single Sign-On(SSO) using this our SmartSteuer Partner login our portal. This user uses https://grundsteuer-service.stage.smartsteuer.de/navigate-to-fino this URL to get logged in to our portal.
    
-   - We are using `login.smartsteuer` route to verify user and login to the portal
+   - We are using `login.smartsteuer` route to verify the user and login into the portal
 
 5. **YES Signup**
    
