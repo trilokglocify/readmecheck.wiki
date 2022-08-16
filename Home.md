@@ -110,13 +110,13 @@ The most important things about code structure in both frontend & backend in Con
   
   - We are using rules for validations requests
   
-  - For making code to abstractions, not concretions, we are using Repository pattern, please use the same.
+  - For making code to abstractions, not concretions, we are using Repository pattern, please use the same
   
   - For email service, we are using event, listeners, and Notifications class with queue job
   
-  - Same as email service, we also use the Notifications class for payment success
+  - Same as email service, we also use the Notifications class for payment success.
   
-  - For the static data or enum values we are using the Utill in the consumer app
+  - For the static data or enum values we are using the Utill in the consumer app.
   
   - All the environment values are coming from config files
   
@@ -143,15 +143,39 @@ Backend-->Frontend: Send response
 
 1. **Verification Process**
    
-   need to update
+   The verification process used to varify the user account. We are verifing the account using two methods: 
+   
+   - By documents
+     
+     We are using `verifications.by-documents.send-sms` route to send sms and `verifications.by-documents.store` route to verify the account.
+   
+   - By bank
+     
+     We are using `verifications.by-bank.verify` route to initialize the process and redirect user to bank list page and `verifications.by-bank.user` route to verify the account using the bank response.
 
 2. **Payment Process**
    
-   need to update
+   Users can use 3 payment gateways to add credits to their accounts:
+   
+   - Sofort
+     
+     We are using `payment` route for redicting the payment screen and `payment.execute` route to credited the payment.
+   
+   - PayPal
+     
+     For paypal payment we are using the same routes as Sofort.
+   
+   - Stripe
+     
+     Pending...
+   
+   And for fino free credit we are using We are using `payment.fino` route.
 
 3. **ELSTER Validation & Submission**
    
-   need to update
+   - ELSTER is the German Federal API to submit Tax. Validation is a call to that API to ask "Is my record valid for submission?" And submission is sending the tax file to the government.
+   
+   - We are using `properties.elster.validate` route to validate and `properties.elster.submit` route to submit the ELSTER.
 
 4. **Login with SmartSteuer**
    
