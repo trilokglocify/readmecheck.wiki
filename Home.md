@@ -136,7 +136,7 @@ Backend: Laravel
 Backend-->Database: Query database
 Database-->Backend: response  
 Database: MySQL  
-Backend-->Frontend: Send response  
+Backend-->Frontend: return response  
 ```
 
 ### Key features shortly explained: What they are good for and where do we find the codes:
