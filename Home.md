@@ -2,15 +2,24 @@
 
 Here is the developer documentation for Consumer App:
 
+### Requirements
+
+    *  PHP : "^7.4"
+    *  Laravel : "^8"
+    *  Node : "14.15"
+    *  Vue : "^3.2.22"
+    *  MySQL
+    *  Composer
+
 ### What repositories do we have and what are they used for?
 
 - **UI-Consumer**
   
-  This repo is in Vue.js with vuex state management which is used for frontend, UX, and for sending Axios requests.
+  This repo is in Vue.js (version 3) with vuex state management which is used for frontend, UX, and for sending Axios requests.
 
 - **API-Consumer**
   
-  This repo handles the backend requests such as validation, verification process, payment process, signup & login via third parties.
+  This repo is in Laravel (version 8) which handles the backend requests such as validation, verification process, payment process, signup & login via third parties.
 
 ### How to set up a local development environment?
 
@@ -194,3 +203,9 @@ Backend-->Frontend: return response
    - We use Skendata to fetch the Property District detail using Skendata API.
    
    - We are using `properties.skendata-fulfillment` and `properties.save-fulfillment` routes to fetch and save the detail.
+
+### Database Schema and Open API
+
+- We have Database Schema in DBML Format (dbml.org) in api-consumer-repository under "docs/db-schema.dbml"
+
+- The OpenAPI Documentation of the Backend in api-consumer-repository under "docs/backend-openapi.yml"
