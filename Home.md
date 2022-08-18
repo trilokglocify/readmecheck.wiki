@@ -206,6 +206,6 @@ Backend-->Frontend: return response
 
 ### Database Schema and Open API
 
-- We have Database Schema in DBML Format (dbml.org) in api-consumer-repository under "docs/db-schema.dbml"
+- We have Database Schema in DBML Format ([dbml.org)]() in api-consumer-repository under "docs/db-schema.dbml"
 
 - The OpenAPI Documentation of the Backend in api-consumer-repository under "docs/backend-openapi.yml"
